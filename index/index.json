@@ -5,333 +5,333 @@
         {
           "divisions": [],
           "name": "Haruulzangi 2026",
-          "path": "competitions/haruulzangi/2026",
+          "path": "competitions/haruul-zangi-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "haruulzangi-2026-qualification-crypto-001",
+                  "id": "haruul-zangi-ctf-2026-qualification-crypto-001",
                   "name": "Gerege",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/crypto/001-gerege",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/crypto/001-gerege",
                   "slug": "001-gerege"
                 },
                 {
                   "category": "crypto",
-                  "id": "haruulzangi-2026-qualification-crypto-002",
+                  "id": "haruul-zangi-ctf-2026-qualification-crypto-002",
                   "name": "Passkey_Nightmare",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/crypto/002-passkey-nightmare",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/crypto/002-passkey-nightmare",
                   "slug": "002-passkey-nightmare"
                 },
                 {
                   "category": "crypto",
-                  "id": "haruulzangi-2026-qualification-crypto-003",
+                  "id": "haruul-zangi-ctf-2026-qualification-crypto-003",
                   "name": "Vivarium",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/crypto/003-vivarium",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/crypto/003-vivarium",
                   "slug": "003-vivarium"
                 },
                 {
                   "category": "forensics",
-                  "id": "haruulzangi-2026-qualification-forensics-001",
+                  "id": "haruul-zangi-ctf-2026-qualification-forensics-001",
                   "name": "Chronofault",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/forensics/001-chronofault",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/forensics/001-chronofault",
                   "slug": "001-chronofault"
                 },
                 {
                   "category": "forensics",
-                  "id": "haruulzangi-2026-qualification-forensics-002",
+                  "id": "haruul-zangi-ctf-2026-qualification-forensics-002",
                   "name": "Enablement",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/forensics/002-enablement",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/forensics/002-enablement",
                   "slug": "002-enablement"
                 },
                 {
                   "category": "forensics",
-                  "id": "haruulzangi-2026-qualification-forensics-003",
+                  "id": "haruul-zangi-ctf-2026-qualification-forensics-003",
                   "name": "Handprint",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/forensics/003-handprint",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/forensics/003-handprint",
                   "slug": "003-handprint"
                 },
                 {
                   "category": "forensics",
-                  "id": "haruulzangi-2026-qualification-forensics-004",
+                  "id": "haruul-zangi-ctf-2026-qualification-forensics-004",
                   "name": "Interval",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/forensics/004-interval",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/forensics/004-interval",
                   "slug": "004-interval"
                 },
                 {
                   "category": "misc",
-                  "id": "haruulzangi-2026-qualification-misc-001",
+                  "id": "haruul-zangi-ctf-2026-qualification-misc-001",
                   "name": "Countersign",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/misc/001-countersign",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/misc/001-countersign",
                   "slug": "001-countersign"
                 },
                 {
                   "category": "misc",
-                  "id": "haruulzangi-2026-qualification-misc-002",
+                  "id": "haruul-zangi-ctf-2026-qualification-misc-002",
                   "name": "Sur_Kharvaa",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/misc/002-sur-kharvaa",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/misc/002-sur-kharvaa",
                   "slug": "002-sur-kharvaa"
                 },
                 {
                   "category": "pwn",
-                  "id": "haruulzangi-2026-qualification-pwn-001",
+                  "id": "haruul-zangi-ctf-2026-qualification-pwn-001",
                   "name": "Cabinet",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/pwn/001-cabinet",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/pwn/001-cabinet",
                   "slug": "001-cabinet"
                 },
                 {
                   "category": "pwn",
-                  "id": "haruulzangi-2026-qualification-pwn-002",
+                  "id": "haruul-zangi-ctf-2026-qualification-pwn-002",
                   "name": "Formality",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/pwn/002-formality",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/pwn/002-formality",
                   "slug": "002-formality"
                 },
                 {
                   "category": "pwn",
-                  "id": "haruulzangi-2026-qualification-pwn-003",
+                  "id": "haruul-zangi-ctf-2026-qualification-pwn-003",
                   "name": "Made_In_Mongolia",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/pwn/003-made-in-mongolia",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/pwn/003-made-in-mongolia",
                   "slug": "003-made-in-mongolia"
                 },
                 {
                   "category": "pwn",
-                  "id": "haruulzangi-2026-qualification-pwn-004",
+                  "id": "haruul-zangi-ctf-2026-qualification-pwn-004",
                   "name": "Payphone",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/pwn/004-payphone",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/pwn/004-payphone",
                   "slug": "004-payphone"
                 },
                 {
                   "category": "pwn",
-                  "id": "haruulzangi-2026-qualification-pwn-005",
+                  "id": "haruul-zangi-ctf-2026-qualification-pwn-005",
                   "name": "Tenure",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/pwn/005-tenure",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/pwn/005-tenure",
                   "slug": "005-tenure"
                 },
                 {
                   "category": "rev",
-                  "id": "haruulzangi-2026-qualification-rev-001",
+                  "id": "haruul-zangi-ctf-2026-qualification-rev-001",
                   "name": "Automaton",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/rev/001-automaton",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/rev/001-automaton",
                   "slug": "001-automaton"
                 },
                 {
                   "category": "rev",
-                  "id": "haruulzangi-2026-qualification-rev-002",
+                  "id": "haruul-zangi-ctf-2026-qualification-rev-002",
                   "name": "Ehlel",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/rev/002-ehlel",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/rev/002-ehlel",
                   "slug": "002-ehlel"
                 },
                 {
                   "category": "rev",
-                  "id": "haruulzangi-2026-qualification-rev-003",
+                  "id": "haruul-zangi-ctf-2026-qualification-rev-003",
                   "name": "Furnace",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/rev/003-furnace",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/rev/003-furnace",
                   "slug": "003-furnace"
                 },
                 {
                   "category": "rev",
-                  "id": "haruulzangi-2026-qualification-rev-004",
+                  "id": "haruul-zangi-ctf-2026-qualification-rev-004",
                   "name": "Trace",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/rev/004-trace",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/rev/004-trace",
                   "slug": "004-trace"
                 },
                 {
                   "category": "web",
-                  "id": "haruulzangi-2026-qualification-web-001",
+                  "id": "haruul-zangi-ctf-2026-qualification-web-001",
                   "name": "Likeness",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/web/001-likeness",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/web/001-likeness",
                   "slug": "001-likeness"
                 },
                 {
                   "category": "web",
-                  "id": "haruulzangi-2026-qualification-web-002",
+                  "id": "haruul-zangi-ctf-2026-qualification-web-002",
                   "name": "My_Avatar",
-                  "path": "competitions/haruulzangi/2026/rounds/qualification/web/002-my-avatar",
+                  "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification/web/002-my-avatar",
                   "slug": "002-my-avatar"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/haruulzangi/2026/rounds/qualification"
+              "path": "competitions/haruul-zangi-ctf/2026/rounds/qualification"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "haruulzangi",
+      "id": "haruul-zangi-ctf",
       "name": "Haruulzangi",
-      "path": "competitions/haruulzangi"
+      "path": "competitions/haruul-zangi-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "MUST 2023",
-          "path": "competitions/must/2023",
+          "path": "competitions/must-ctf/2023",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "must-2023-qualification-crypto-001",
+                  "id": "must-ctf-2023-qualification-crypto-001",
                   "name": "Password_Manager",
-                  "path": "competitions/must/2023/rounds/qualification/crypto/001-password-manager",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/crypto/001-password-manager",
                   "slug": "001-password-manager"
                 },
                 {
                   "category": "crypto",
-                  "id": "must-2023-qualification-crypto-002",
+                  "id": "must-ctf-2023-qualification-crypto-002",
                   "name": "mozart",
-                  "path": "competitions/must/2023/rounds/qualification/crypto/002-mozart",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/crypto/002-mozart",
                   "slug": "002-mozart"
                 },
                 {
                   "category": "crypto",
-                  "id": "must-2023-qualification-crypto-003",
+                  "id": "must-ctf-2023-qualification-crypto-003",
                   "name": "warm_up",
-                  "path": "competitions/must/2023/rounds/qualification/crypto/003-warm-up",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/crypto/003-warm-up",
                   "slug": "003-warm-up"
                 },
                 {
                   "category": "forensics",
-                  "id": "must-2023-qualification-forensics-001",
+                  "id": "must-ctf-2023-qualification-forensics-001",
                   "name": "Attack_1",
-                  "path": "competitions/must/2023/rounds/qualification/forensics/001-attack-1",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/forensics/001-attack-1",
                   "slug": "001-attack-1"
                 },
                 {
                   "category": "forensics",
-                  "id": "must-2023-qualification-forensics-002",
+                  "id": "must-ctf-2023-qualification-forensics-002",
                   "name": "Attack_2",
-                  "path": "competitions/must/2023/rounds/qualification/forensics/002-attack-2",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/forensics/002-attack-2",
                   "slug": "002-attack-2"
                 },
                 {
                   "category": "forensics",
-                  "id": "must-2023-qualification-forensics-003",
+                  "id": "must-ctf-2023-qualification-forensics-003",
                   "name": "Attack_3",
-                  "path": "competitions/must/2023/rounds/qualification/forensics/003-attack-3",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/forensics/003-attack-3",
                   "slug": "003-attack-3"
                 },
                 {
                   "category": "forensics",
-                  "id": "must-2023-qualification-forensics-004",
+                  "id": "must-ctf-2023-qualification-forensics-004",
                   "name": "Attack_4",
-                  "path": "competitions/must/2023/rounds/qualification/forensics/004-attack-4",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/forensics/004-attack-4",
                   "slug": "004-attack-4"
                 },
                 {
                   "category": "misc",
-                  "id": "must-2023-qualification-misc-001",
+                  "id": "must-ctf-2023-qualification-misc-001",
                   "name": "Arga_Bilig",
-                  "path": "competitions/must/2023/rounds/qualification/misc/001-arga-bilig",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/misc/001-arga-bilig",
                   "slug": "001-arga-bilig"
                 },
                 {
                   "category": "misc",
-                  "id": "must-2023-qualification-misc-002",
+                  "id": "must-ctf-2023-qualification-misc-002",
                   "name": "Stinging",
-                  "path": "competitions/must/2023/rounds/qualification/misc/002-stinging",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/misc/002-stinging",
                   "slug": "002-stinging"
                 },
                 {
                   "category": "misc",
-                  "id": "must-2023-qualification-misc-003",
+                  "id": "must-ctf-2023-qualification-misc-003",
                   "name": "secure",
-                  "path": "competitions/must/2023/rounds/qualification/misc/003-secure",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/misc/003-secure",
                   "slug": "003-secure"
                 },
                 {
                   "category": "pwn",
-                  "id": "must-2023-qualification-pwn-001",
+                  "id": "must-ctf-2023-qualification-pwn-001",
                   "name": "Call_me_by_address",
-                  "path": "competitions/must/2023/rounds/qualification/pwn/001-call-me-by-address",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/pwn/001-call-me-by-address",
                   "slug": "001-call-me-by-address"
                 },
                 {
                   "category": "pwn",
-                  "id": "must-2023-qualification-pwn-002",
+                  "id": "must-ctf-2023-qualification-pwn-002",
                   "name": "Overflux",
-                  "path": "competitions/must/2023/rounds/qualification/pwn/002-overflux",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/pwn/002-overflux",
                   "slug": "002-overflux"
                 },
                 {
                   "category": "pwn",
-                  "id": "must-2023-qualification-pwn-003",
+                  "id": "must-ctf-2023-qualification-pwn-003",
                   "name": "Register",
-                  "path": "competitions/must/2023/rounds/qualification/pwn/003-register",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/pwn/003-register",
                   "slug": "003-register"
                 },
                 {
                   "category": "pwn",
-                  "id": "must-2023-qualification-pwn-004",
+                  "id": "must-ctf-2023-qualification-pwn-004",
                   "name": "my_cat",
-                  "path": "competitions/must/2023/rounds/qualification/pwn/004-my-cat",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/pwn/004-my-cat",
                   "slug": "004-my-cat"
                 },
                 {
                   "category": "rev",
-                  "id": "must-2023-qualification-rev-001",
+                  "id": "must-ctf-2023-qualification-rev-001",
                   "name": "2FA_Easy",
-                  "path": "competitions/must/2023/rounds/qualification/rev/001-2fa-easy",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/rev/001-2fa-easy",
                   "slug": "001-2fa-easy"
                 },
                 {
                   "category": "rev",
-                  "id": "must-2023-qualification-rev-002",
+                  "id": "must-ctf-2023-qualification-rev-002",
                   "name": "2FA_Hard",
-                  "path": "competitions/must/2023/rounds/qualification/rev/002-2fa-hard",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/rev/002-2fa-hard",
                   "slug": "002-2fa-hard"
                 },
                 {
                   "category": "rev",
-                  "id": "must-2023-qualification-rev-003",
+                  "id": "must-ctf-2023-qualification-rev-003",
                   "name": "King_And_His_Servant",
-                  "path": "competitions/must/2023/rounds/qualification/rev/003-king-and-his-servant",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/rev/003-king-and-his-servant",
                   "slug": "003-king-and-his-servant"
                 },
                 {
                   "category": "rev",
-                  "id": "must-2023-qualification-rev-004",
+                  "id": "must-ctf-2023-qualification-rev-004",
                   "name": "a_lot_of_technique",
-                  "path": "competitions/must/2023/rounds/qualification/rev/004-a-lot-of-technique",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/rev/004-a-lot-of-technique",
                   "slug": "004-a-lot-of-technique"
                 },
                 {
                   "category": "rev",
-                  "id": "must-2023-qualification-rev-005",
+                  "id": "must-ctf-2023-qualification-rev-005",
                   "name": "sxor",
-                  "path": "competitions/must/2023/rounds/qualification/rev/005-sxor",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/rev/005-sxor",
                   "slug": "005-sxor"
                 },
                 {
                   "category": "stegano",
-                  "id": "must-2023-qualification-stegano-001",
+                  "id": "must-ctf-2023-qualification-stegano-001",
                   "name": "Kill_Wall_Hill",
-                  "path": "competitions/must/2023/rounds/qualification/stegano/001-kill-wall-hill",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/stegano/001-kill-wall-hill",
                   "slug": "001-kill-wall-hill"
                 },
                 {
                   "category": "stegano",
-                  "id": "must-2023-qualification-stegano-002",
+                  "id": "must-ctf-2023-qualification-stegano-002",
                   "name": "Never_Give_Up",
-                  "path": "competitions/must/2023/rounds/qualification/stegano/002-never-give-up",
+                  "path": "competitions/must-ctf/2023/rounds/qualification/stegano/002-never-give-up",
                   "slug": "002-never-give-up"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/must/2023/rounds/qualification"
+              "path": "competitions/must-ctf/2023/rounds/qualification"
             }
           ],
           "year": 2023
         }
       ],
-      "id": "must",
+      "id": "must-ctf",
       "name": "MUST",
-      "path": "competitions/must"
+      "path": "competitions/must-ctf"
     }
   ],
   "schema_version": "1.0"

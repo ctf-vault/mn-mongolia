@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: haruul-zangi-ctf-2026
+competition_id: haruul-zangi-ctf
+year: 2026
+name: Haruulzangi 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-08-22'
+  end: '2026-08-23'
+statistics:
+  participant_count: 60
+  challenge_count: null
+references:
+- title: CTFtime event 3379
+  url: https://ctftime.org/event/3379/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Haruulzangi/2026/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
